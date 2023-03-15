@@ -12,11 +12,21 @@
 `tar -xvzf 3.2.0.tar.gz`
 
 ## step 3 (config cmake)
-`cmake-gui`
-
-## step 4 (make and make install)
 `mkdir build`
 
-`cd opencv-3.2.0`
+`cmake-gui`
 
-`make && make install`
+if error with "CMake Error at 3rdparty/ippicv/downloader.cmake:73"
+
+oepn file ./opencv-3.2.0/3rdparty/ippicv/downloader.cmake and replace
+
+`set(OPENCV_ICV_URL "https://raw.githubusercontent.com/opencv/opencv_3rdparty/${IPPICV_BINARIES_COMMIT}/ippicv")`
+
+with 
+
+`set(OPENCV_ICV_URL "https://hub.gitmirror.com/https://raw.githubusercontent.com/opencv/opencv_3rdparty/${IPPICV_BINARIES_COMMIT}/ippicv")`
+
+## step 4 (make and make install)
+`cd build`
+
+`make && sudo make install`
