@@ -1,10 +1,11 @@
-step 1 
+## step 1 
 sudo apt-get install build-essential git wget
 
 wget https://download.qt.io/archive/qt/5.12/5.12.12/single/qt-everywhere-src-5.12.12.tar.xz
 
 tar -xvf qt-everywhere-src-5.12.12.tar.xz
 
+## step 2
 mkdir build
 
 cd build
@@ -20,3 +21,8 @@ gedit qt-config.sh
 if error: ‘numeric_limits’ is not a member of ‘std’
 
 open relative file and add #include \<limits\>
+
+## step 3
+after config done and run:
+
+gmake  && gmake install
