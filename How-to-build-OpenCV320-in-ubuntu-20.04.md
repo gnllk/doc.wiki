@@ -27,6 +27,12 @@ with
 `set(OPENCV_ICV_URL "https://hub.gitmirror.com/https://raw.githubusercontent.com/opencv/opencv_3rdparty/${IPPICV_BINARIES_COMMIT}/ippicv")`
 
 ## step 4 (make and make install)
+gedit ./opencv-3.2.0/modules/videoio/src/cap_ffmpeg_impl.hpp
+
+replace CODEC_FLAG_GLOBAL_HEADER with AV_CODEC_FLAG_GLOBAL_HEADER
+
+replace AVFMT_RAWPICTURE with AVFMT_NOFILE
+
 `cd build`
 
 `make && sudo make install`
