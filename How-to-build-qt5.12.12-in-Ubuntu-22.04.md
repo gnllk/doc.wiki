@@ -19,4 +19,4 @@ gedit qt-config.sh
 
 if error: ‘numeric_limits’ is not a member of ‘std’
 
-open relative file and add #include <limits>
+open relative file and add #include \<limits\>
