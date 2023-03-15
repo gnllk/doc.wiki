@@ -25,6 +25,8 @@ open relative file and add `#include \<limits\>`
 ## step 3
 after config done and run:
 
+`sudo ln -s /usr/bin/python3 /usr/bin/python`
+
 `export PATH=$PATH:/home/[yourName]/Apps/gcc-linaro-7.5.0-2019.12-x86_64_aarch64-linux-gnu/bin`
 
 `gmake  && gmake install`
