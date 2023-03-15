@@ -15,6 +15,8 @@
 `cmake-gui`
 
 ## step 4 (make and make install)
+`mkdir build`
+
 `cd opencv-3.2.0`
 
 `make && make install`
